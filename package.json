@@ -1,0 +1,16 @@
+{
+  "name": "cv-geronimo-banegas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CV interactivo de Gerónimo Banegas Knuttzen — HTML, Tailwind CSS y JavaScript vainilla.",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./src/input.css -o ./assets/styles.css --watch",
+    "build": "npx tailwindcss -i ./src/input.css -o ./assets/styles.css --minify",
+    "serve": "npx serve .",
+    "pdf": "node scripts/make-pdf.mjs",
+    "og": "node scripts/make-og.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

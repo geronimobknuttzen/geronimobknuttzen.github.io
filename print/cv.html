@@ -1,0 +1,1204 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Gerónimo Banegas Knuttzen — CV</title>
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=satoshi@400,500,700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <style>
+      :root {
+        --ink: #1b1a17;
+        --muted: #5b5952;
+        --faint: #6e6b62;
+        --accent: #a65c18;
+        --line: rgba(27, 26, 23, 0.16);
+        --paper: #ffffff;
+      }
+
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #fff;
+      }
+
+      body {
+        font-family: 'Satoshi', -apple-system, sans-serif;
+        color: var(--ink);
+        font-size: 8.8pt;
+        line-height: 1.4;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .page {
+        width: 210mm;
+        min-height: 297mm;
+        padding: 11mm 13mm 8mm;
+        position: relative;
+        background: var(--paper);
+      }
+
+      .page + .page {
+        border-top: 0;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: 'Cabinet Grotesk', 'Satoshi', sans-serif;
+        margin: 0;
+        letter-spacing: -0.02em;
+      }
+
+      .mono {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 6.6pt;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--faint);
+      }
+
+      /* ---------- Encabezado ---------- */
+      .head {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8mm;
+        align-items: end;
+        padding-bottom: 4mm;
+        border-bottom: 1.2pt solid var(--ink);
+      }
+
+      .head h1 {
+        font-size: 24pt;
+        line-height: 0.95;
+        font-weight: 700;
+      }
+
+      .head .role {
+        margin-top: 2mm;
+        font-size: 8.8pt;
+        color: var(--muted);
+      }
+
+      .contact {
+        text-align: right;
+        font-size: 7.8pt;
+        line-height: 1.5;
+        color: var(--muted);
+      }
+
+      .contact a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .contact .k {
+        color: var(--faint);
+      }
+
+      /* ---------- Secciones ---------- */
+      section {
+        margin-top: 3.2mm;
+      }
+
+      .sec-head {
+        display: flex;
+        align-items: baseline;
+        gap: 2mm;
+        margin-bottom: 2.4mm;
+      }
+
+      .sec-head .num {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 6.6pt;
+        color: var(--accent);
+        letter-spacing: 0.08em;
+      }
+
+      .sec-head h2 {
+        font-size: 10pt;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-weight: 700;
+      }
+
+      .sec-head .rule {
+        flex: 1;
+        height: 0.6pt;
+        background: var(--line);
+        transform: translateY(-1.2mm);
+      }
+
+      .summary {
+        font-size: 8.7pt;
+        line-height: 1.45;
+        margin: 0;
+        max-width: 175mm;
+      }
+
+      /* ---------- Experiencia ---------- */
+      .job {
+        display: grid;
+        grid-template-columns: 27mm 1fr;
+        gap: 4mm;
+        padding: 2mm 0;
+        border-top: 0.5pt solid var(--line);
+        break-inside: avoid;
+      }
+
+      .job:first-of-type {
+        border-top: 0;
+        padding-top: 0;
+      }
+
+      .job .when {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 6.2pt;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        color: var(--faint);
+        padding-top: 0.8mm;
+        white-space: nowrap;
+      }
+
+      .job h3 {
+        font-size: 9.9pt;
+        font-weight: 700;
+        line-height: 1.18;
+      }
+
+      .job .org {
+        font-size: 7.4pt;
+        color: var(--muted);
+        margin-top: 0.3mm;
+      }
+
+      .job ul {
+        margin: 1.2mm 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .job li {
+        position: relative;
+        padding-left: 3.2mm;
+        margin-bottom: 0.55mm;
+        font-size: 8.35pt;
+        line-height: 1.36;
+      }
+
+      .job li::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 1.5mm;
+        width: 1.2mm;
+        height: 0.5pt;
+        background: var(--accent);
+      }
+
+      .stack {
+        margin-top: 1mm;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 6.2pt;
+        letter-spacing: 0.04em;
+        color: var(--faint);
+      }
+
+      /* ---------- Proyectos ---------- */
+      .project {
+        display: grid;
+        grid-template-columns: 27mm 1fr;
+        gap: 4mm;
+        padding: 1mm 0;
+        border-top: 0.5pt solid var(--line);
+        break-inside: avoid;
+      }
+
+      .project:first-of-type {
+        border-top: 0;
+      }
+
+      .project .state {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 6.4pt;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--accent);
+        padding-top: 0.8mm;
+      }
+
+      .project h3 {
+        font-size: 9.4pt;
+        display: inline;
+      }
+
+      .project p {
+        display: inline;
+        margin: 0;
+        font-size: 8.35pt;
+        color: var(--muted);
+        line-height: 1.4;
+      }
+
+      .project .stack {
+        margin-top: 0.8mm;
+      }
+
+      /* ---------- Capacidades ---------- */
+      .skills {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .skill-group {
+        display: grid;
+        grid-template-columns: 24mm 1fr;
+        gap: 4mm;
+        padding: 0.55mm 0;
+        border-top: 0.5pt solid var(--line);
+        break-inside: avoid;
+      }
+
+      .skill-group .label {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 6.4pt;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--faint);
+        padding-top: 0.4mm;
+      }
+
+      .skill-group .value {
+        font-size: 8.25pt;
+        line-height: 1.4;
+      }
+
+      /* ---------- Formación ---------- */
+      .edu {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2mm 10mm;
+      }
+
+      .edu-col h3 {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 6.4pt;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--faint);
+        font-weight: 400;
+        margin-bottom: 1.6mm;
+      }
+
+      .edu-item {
+        padding: 0.55mm 0;
+        border-top: 0.5pt solid var(--line);
+        break-inside: avoid;
+      }
+
+      .edu-item .t {
+        font-size: 8.25pt;
+        font-weight: 500;
+        line-height: 1.22;
+      }
+
+      .edu-item .m {
+        font-size: 7.8pt;
+        color: var(--muted);
+      }
+
+      .edu-item .d {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 6.2pt;
+        color: var(--faint);
+        float: right;
+        padding-left: 2mm;
+      }
+
+      .footer {
+        position: absolute;
+        left: 13mm;
+        right: 13mm;
+        bottom: 6mm;
+        display: flex;
+        justify-content: space-between;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 6pt;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--faint);
+        border-top: 0.5pt solid var(--line);
+        padding-top: 2mm;
+      }
+
+      .runhead {
+        position: absolute;
+        top: 5mm;
+        left: 13mm;
+        right: 13mm;
+        display: flex;
+        justify-content: space-between;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 6pt;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--faint);
+      }
+
+      .cols-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 10mm;
+      }
+
+      @media screen {
+        body {
+          background: #e9e7e1;
+          padding: 10mm 0;
+        }
+        .page {
+          margin: 0 auto 8mm;
+          box-shadow: 0 4px 24px rgba(0, 0, 0, 0.14);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ============ Página 1 ============ -->
+    <article class="page">
+      <header class="head">
+        <div>
+          <h1>Gerónimo Banegas<br />Knuttzen</h1>
+          <p class="role">
+            Soporte IT SSR · Infraestructura y ciberseguridad · Desarrollo web
+          </p>
+        </div>
+        <div class="contact">
+          <div><span class="k">Email</span> geronimo.bknuttzen@gmail.com</div>
+          <div><span class="k">LinkedIn</span> /in/geronimo-banegas-knuttzen</div>
+          <div><span class="k">Base</span> Buenos Aires, AR · UTC−3</div>
+        </div>
+      </header>
+
+      <section>
+        <div class="sec-head">
+          <span class="num">01</span>
+          <h2>Perfil</h2>
+          <span class="rule"></span>
+        </div>
+        <p class="summary">
+          Analista de soporte IT senior con seis años de experiencia en soporte multinivel,
+          administración de infraestructura Linux y Windows, bases de datos y automatización.
+          Actualmente en Minders, donde diseño controles de ciberseguridad, administro activos
+          digitales y sostengo la continuidad operativa. Estudio la Licenciatura en Ciberdefensa
+          (UNDEF) y trabajo con Microsoft Entra, AWS, PostgreSQL y Nginx. Docente de NTICx y
+          desarrollador web: construyo herramientas internas cuando el proceso lo necesita.
+        </p>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <span class="num">02</span>
+          <h2>Experiencia</h2>
+          <span class="rule"></span>
+        </div>
+
+        <div class="job">
+          <div class="when">dic 2025 — hoy</div>
+          <div>
+            <h3>Soporte IT SSR</h3>
+            <div class="org">Minders · Buenos Aires · Híbrido</div>
+            <ul>
+              <li>Diseño e implemento controles de ciberseguridad y administro la infraestructura IT.</li>
+              <li>Gestiono activos digitales, asignación de equipos y control de inventario.</li>
+              <li>Administro el sitio web corporativo y acompaño la migración a Strapi 5 como referente técnico y de seguridad.</li>
+              <li>Resuelvo incidentes de usuarios y de operación, con documentación de cada caso.</li>
+            </ul>
+            <div class="stack">Linux · Windows · Microsoft Entra · Nginx · PostgreSQL · Strapi</div>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">abr 2025 — may 2025</div>
+          <div>
+            <h3>Agente de Soporte Senior</h3>
+            <div class="org">EducaciónIT · Buenos Aires</div>
+            <ul>
+              <li>Supervisé la operación del Help Desk y coordiné las actividades de soporte.</li>
+              <li>Administré infraestructura y activos digitales, incluidos procesos de inventario.</li>
+              <li>Desarrollé automatizaciones para reducir tareas repetitivas del flujo de soporte.</li>
+            </ul>
+            <div class="stack">Help Desk · Automatización · Inventario</div>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">sep 2022 — feb 2025</div>
+          <div>
+            <h3>Agente de Soporte Junior</h3>
+            <div class="org">EducaciónIT · Buenos Aires</div>
+            <ul>
+              <li>Soporte técnico multinivel a usuarios finales, presencial y remoto.</li>
+              <li>Mantenimiento de infraestructura y diagnóstico de fallas de software, hardware y red.</li>
+              <li>Mantenimiento de entornos de base de datos y disponibilidad de datos operativos.</li>
+            </ul>
+            <div class="stack">Soporte N1/N2 · Redes · SQL Server · Documentación</div>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">mar 2024 — hoy</div>
+          <div>
+            <h3>Docente de NTICx</h3>
+            <div class="org">Colegio Secundario SCM · Buenos Aires</div>
+            <ul>
+              <li>Dicto Nuevas Tecnologías de la Información y la Conectividad en nivel secundario.</li>
+              <li>Armo materiales y actividades prácticas de alfabetización digital, productividad y conectividad.</li>
+            </ul>
+            <div class="stack">Docencia · Material didáctico · Alfabetización digital</div>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">dic 2020 — mar 2022</div>
+          <div>
+            <h3>Administrador de Sistemas</h3>
+            <div class="org">MaxMat S.R.L. · Buenos Aires</div>
+            <ul>
+              <li>Administré los sistemas del negocio, desarrollé software interno y di soporte N1/N2.</li>
+            </ul>
+            <div class="stack">Windows · Soporte N1/N2 · Desarrollo interno</div>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">mar 2022 — ago 2022</div>
+          <div>
+            <h3>Desarrollador Web</h3>
+            <div class="org">Freelance · Remoto</div>
+            <ul>
+              <li>Desarrollé sitios, portafolios y soluciones de e-commerce con PHP, JavaScript, HTML y CSS.</li>
+              <li>Implementé entornos Moodle y entregué soluciones a medida tras relevar requerimientos.</li>
+            </ul>
+            <div class="stack">PHP · JavaScript · CSS · Moodle</div>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">ago 2020 — nov 2020</div>
+          <div>
+            <h3>Administrador de Sistemas</h3>
+            <div class="org">BGR SRL · Buenos Aires</div>
+            <ul>
+              <li>Gestioné los sistemas IT de la empresa e implementé software con asistencia al personal.</li>
+            </ul>
+            <div class="stack">Sistemas · Soporte</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer">
+        <span>Gerónimo Banegas Knuttzen · CV</span>
+        <span>Página 1 de 2</span>
+      </div>
+    </article>
+
+    <!-- ============ Página 2 ============ -->
+    <article class="page">
+      <div class="runhead">
+        <span>Gerónimo Banegas Knuttzen · Curriculum vitae</span>
+        <span>2026</span>
+      </div>
+      <section style="margin-top: 0">
+        <div class="sec-head">
+          <span class="num">03</span>
+          <h2>Proyectos</h2>
+          <span class="rule"></span>
+        </div>
+
+        <div class="project">
+          <div class="state">MVP en curso</div>
+          <div>
+            <h3>Riesgos y BIA.</h3>
+            <p>
+              Riesgo por proceso en cinco pilares —procesos, infraestructura, tecnología,
+              personas y factores externos— con impacto cuantificado para el BIA.
+            </p>
+            <div class="stack">Apps Script · Google Sheets · JavaScript</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="state">Prototipo</div>
+          <div>
+            <h3>Minders Support.</h3>
+            <p>
+              App para macOS que reúne diagnósticos en un reporte de incidente; la persona lo
+              revisa y decide cómo enviarlo, sin envío automático.
+            </p>
+            <div class="stack">Swift · SwiftUI · macOS</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="state">API probada</div>
+          <div>
+            <h3>IP Sys — Backend.</h3>
+            <p>
+              API en Go sobre PostgreSQL con Supabase Auth y autorización por membresía y
+              organización; identidad, listado y alta de expedientes.
+            </p>
+            <div class="stack">Go · PostgreSQL · Supabase · Auth</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="state">Diseño</div>
+          <div>
+            <h3>PhishLab.</h3>
+            <p>
+              Simulación de phishing interno con escenarios por audiencia, página educativa e
+              informes agregados; mide reporte y aprendizaje.
+            </p>
+            <div class="stack">Concientización · Threat simulation · Gobernanza</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="state">Staging listo</div>
+          <div>
+            <h3>Migración a Strapi 5.</h3>
+            <p>
+              Ubuntu 24.04 con Strapi 5 bajo PM2, PostgreSQL y Nginx con HTTPS; SSH sólo por
+              clave, sin root, y firewall activo.
+            </p>
+            <div class="stack">Ubuntu · Nginx · PM2 · Let's Encrypt</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="state">Borrador</div>
+          <div>
+            <h3>Accesos por rol.</h3>
+            <p>
+              Marco que separa qué dispositivo corresponde a un puesto de qué sistemas y permisos
+              necesita: riesgo, aprobación, SSO, MFA y acceso temporal.
+            </p>
+            <div class="stack">Gobernanza IT · MDM · Cumplimiento</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="state">Diseño</div>
+          <div>
+            <h3>Buzón Gmail con n8n.</h3>
+            <p>
+              Leer un buzón, extraer adjuntos y etiquetar mensajes sin contraseña ni delegación:
+              Apps Script como puente a un webhook autenticado, con idempotencia por ID.
+            </p>
+            <div class="stack">n8n · Apps Script · Webhooks</div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <span class="num">04</span>
+          <h2>Capacidades técnicas</h2>
+          <span class="rule"></span>
+        </div>
+
+        <div class="skills">
+          <div class="skill-group">
+            <div class="label">Lenguajes</div>
+            <div class="value">JavaScript, TypeScript, Node.js, PHP, Python, Go, SQL, Bash, PowerShell, Visual Basic</div>
+          </div>
+          <div class="skill-group">
+            <div class="label">Sistemas</div>
+            <div class="value">Ubuntu, Debian, Linux Mint, Windows Server, Windows 10/11, macOS</div>
+          </div>
+          <div class="skill-group">
+            <div class="label">Cloud e infra</div>
+            <div class="value">Microsoft Entra, AWS, GCP, Nginx, PM2, OPNsense, Cisco, VirtualBox</div>
+          </div>
+          <div class="skill-group">
+            <div class="label">Datos</div>
+            <div class="value">PostgreSQL, SQL Server, MySQL, Supabase, modelado y consultas</div>
+          </div>
+          <div class="skill-group">
+            <div class="label">Seguridad</div>
+            <div class="value">Zero Trust, gestión de identidades, hardening, auditoría de sistemas, continuidad operativa</div>
+          </div>
+          <div class="skill-group">
+            <div class="label">Herramientas</div>
+            <div class="value">Git, Microsoft 365, Google Workspace, Confluence, YouTrack, Trello, Postman, VS Code</div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <span class="num">05</span>
+          <h2>Formación y certificaciones</h2>
+          <span class="rule"></span>
+        </div>
+
+        <div class="edu">
+          <div class="edu-col">
+            <h3>Estudios</h3>
+            <div class="edu-item">
+              <span class="d">2026—</span>
+              <div class="t">Licenciatura en Ciberdefensa</div>
+              <div class="m">UNDEF · en curso</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">2024</span>
+              <div class="t">Diplomatura en Auditoría de Sistemas</div>
+              <div class="m">ESEP</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">2021</span>
+              <div class="t">Diplomatura en Desarrollo Full Stack</div>
+              <div class="m">Universidad del Salvador</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">2006</span>
+              <div class="t">Técnico en Electromecánica</div>
+              <div class="m">EET N.º 461</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">B2</span>
+              <div class="t">Inglés intermedio alto · Español nativo</div>
+              <div class="m">Idiomas</div>
+            </div>
+          </div>
+
+          <div class="edu-col">
+            <h3>Certificaciones</h3>
+            <div class="edu-item">
+              <span class="d">nov 2025</span>
+              <div class="t">SC-100 Microsoft Cybersecurity Architect</div>
+              <div class="m">Microsoft Learn</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">sep 2025</span>
+              <div class="t">LFS183 Zero Trust</div>
+              <div class="m">Linux Foundation</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">sep 2025</span>
+              <div class="t">Linux SysAdmin</div>
+              <div class="m">EducaciónIT</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">may 2025</span>
+              <div class="t">LFC108 Cybersecurity Essentials</div>
+              <div class="m">Linux Foundation</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">jul 2024</span>
+              <div class="t">Introducción a DevOps</div>
+              <div class="m">EducaciónIT</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">mar 2024</span>
+              <div class="t">Introducción a Linux</div>
+              <div class="m">EducaciónIT</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">nov 2023</span>
+              <div class="t">Análisis y Diseño con SQL Server</div>
+              <div class="m">EducaciónIT</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">2023</span>
+              <div class="t">Fundamentos de SQL Server</div>
+              <div class="m">EducaciónIT</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">2022</span>
+              <div class="t">AWS Academy Cloud Foundations</div>
+              <div class="m">Amazon Academy</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">2022</span>
+              <div class="t">Lógica de Programación 1 y 2</div>
+              <div class="m">Alura Latam</div>
+            </div>
+            <div class="edu-item">
+              <span class="d">2022</span>
+              <div class="t">Introducción a la Ciberseguridad</div>
+              <div class="m">Pulsión Digital</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer">
+        <span>Página 2 de 2</span>
+      </div>
+    </article>
+  <script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  const PICK_CAPABILITIES = ["pick"];
+  const PICK_CHAIN_LENGTH = 4;
+  const PICK_MAX_TEXT_CHARS = 120;
+  const PICK_MAX_HTML_CHARS = 300;
+
+  function truncate(value, maxChars) {
+    return value.length > maxChars ? value.slice(0, maxChars - 1) + "…" : value;
+  }
+
+  function isPickableElement(element) {
+    return (
+      element instanceof Element &&
+      element !== document.documentElement &&
+      element !== document.body
+    );
+  }
+
+  function resolvePickTarget(x, y) {
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+    const element = document.elementFromPoint(x, y);
+    return isPickableElement(element) ? element.closest("svg") || element : null;
+  }
+
+  function pickLabel(element) {
+    if (element.id) return element.localName + "#" + element.id;
+    return [element.localName].concat(Array.from(element.classList).slice(0, 2)).join(".");
+  }
+
+  // Only attributes that help find the element in source. data-* values and URL
+  // query strings or fragments can carry tokens.
+  const PICK_ATTRIBUTES = new Set([
+    "id",
+    "class",
+    "name",
+    "type",
+    "role",
+    "alt",
+    "aria-label",
+    "href",
+    "src",
+  ]);
+
+  function pickAttributeValue(attribute) {
+    return attribute.name === "href" || attribute.name === "src"
+      ? attribute.value.split(/[?#]/)[0]
+      : attribute.value;
+  }
+
+  function describePickElement(element) {
+    const chain = [];
+    for (
+      let current = element;
+      isPickableElement(current) && chain.length < PICK_CHAIN_LENGTH;
+      current = current.parentElement
+    ) {
+      chain.unshift(current);
+    }
+    const attributes = Array.from(element.attributes)
+      .filter((attribute) => PICK_ATTRIBUTES.has(attribute.name))
+      .map((attribute) => ` ${attribute.name}="${pickAttributeValue(attribute).replace(/"/g, "&quot;")}"`)
+      .join("");
+    const text = (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim();
+    return {
+      chain: chain.map(pickLabel),
+      html: truncate(`<${element.localName}${attributes}>`, PICK_MAX_HTML_CHARS),
+      text: text ? truncate(text, PICK_MAX_TEXT_CHARS) : undefined,
+    };
+  }
+
+  // Hover asks once per frame, and innerText on a large section forces layout,
+  // so only the rect is re-read while the pointer stays on the same element.
+  // Clicks ask for fresh details since the page may have changed the element.
+  let lastPick = null;
+
+  function describePickTarget(element, fresh) {
+    if (fresh || lastPick?.element !== element) {
+      lastPick = { element, details: describePickElement(element) };
+    }
+    const rect = element.getBoundingClientRect();
+    return {
+      rect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      ...lastPick.details,
+    };
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+      capabilities: PICK_CAPABILITIES,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_PICK") {
+      const element = resolvePickTarget(event.data.x, event.data.y);
+      postToTrustedTop({
+        type: "INLINE_EDIT_PICK_RESULT",
+        seq: event.data.seq,
+        target: element ? describePickTarget(element, event.data.fresh === true) : null,
+      });
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>

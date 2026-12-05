@@ -1,0 +1,1537 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gerónimo Banegas Knuttzen — Soporte IT, Ciberdefensa y Desarrollo</title>
+    <meta
+      name="description"
+      content="CV de Gerónimo Banegas Knuttzen: soporte IT senior, administración de infraestructura, ciberseguridad y desarrollo web. Experiencia, proyectos y certificaciones."
+    />
+    <meta name="author" content="Gerónimo Banegas Knuttzen" />
+    <meta name="theme-color" content="#f5f4f0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Gerónimo Banegas Knuttzen — CV" />
+    <meta
+      property="og:description"
+      content="Soporte IT senior, ciberdefensa y desarrollo web. Infraestructura, identidad, automatización y seguridad."
+    />
+    <meta property="og:image" content="assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=satoshi@400,500,700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+
+    <script>
+      // Evita el destello de tema y habilita los estados de animación.
+      (function () {
+        document.documentElement.classList.add('js');
+        var system = window.matchMedia('(prefers-color-scheme: dark)');
+        document.documentElement.setAttribute('data-theme', system.matches ? 'dark' : 'light');
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Gerónimo Banegas Knuttzen",
+        "jobTitle": "Analista de Soporte IT SSR",
+        "email": "mailto:geronimo.bknuttzen@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Buenos Aires",
+          "addressCountry": "AR"
+        },
+        "knowsLanguage": ["es", "en"],
+        "sameAs": ["https://www.linkedin.com/in/geronimo-banegas-knuttzen"],
+        "worksFor": { "@type": "Organization", "name": "Minders" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "UNDEF — Universidad de la Defensa Nacional" },
+          { "@type": "CollegeOrUniversity", "name": "Universidad del Salvador" }
+        ]
+      }
+    </script>
+  </head>
+
+  <body id="top">
+    <a
+      href="#contenido"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:text-canvas"
+      >Saltar al contenido</a
+    >
+
+    <!-- ===================== Header ===================== -->
+    <header id="site-header" class="fixed inset-x-0 top-0 z-50 border-b border-transparent">
+      <div class="shell flex h-[68px] items-center justify-between gap-4">
+        <a href="#top" class="flex items-center gap-3" aria-label="Inicio — Gerónimo Banegas Knuttzen">
+          <span
+            class="grid h-9 w-9 place-items-center border border-line/25 font-mono text-[11px] tracking-[0.02em]"
+            aria-hidden="true"
+            >GB</span
+          >
+          <span class="hidden text-[13px] font-medium leading-tight sm:block">
+            Gerónimo Banegas<br class="hidden xl:block" />
+            <span class="text-muted"> Knuttzen</span>
+          </span>
+        </a>
+
+        <nav class="hidden items-center lg:flex" aria-label="Secciones del CV">
+          <a class="nav-link" href="#perfil" data-nav="perfil">Perfil</a>
+          <a class="nav-link" href="#experiencia" data-nav="experiencia">Experiencia</a>
+          <a class="nav-link" href="#proyectos" data-nav="proyectos">Proyectos</a>
+          <a class="nav-link" href="#capacidades" data-nav="capacidades">Capacidades</a>
+          <a class="nav-link" href="#formacion" data-nav="formacion">Formación</a>
+          <a class="nav-link" href="#contacto" data-nav="contacto">Contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button
+            id="theme-toggle"
+            class="icon-btn"
+            type="button"
+            aria-label="Cambiar a modo oscuro"
+            title="Cambiar tema"
+          >
+            <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" class="theme-sun" />
+              <g class="theme-sun" stroke-linecap="round">
+                <path d="M12 2.6v2.2M12 19.2v2.2M4.4 12H2.2M21.8 12h-2.2M6.6 6.6 5 5M19 19l-1.6-1.6M17.4 6.6 19 5M5 19l1.6-1.6" />
+              </g>
+              <path class="theme-moon" d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4Z" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <a
+            class="btn btn-primary hidden h-11 px-4 sm:inline-flex"
+            href="assets/cv-geronimo-banegas.pdf"
+            download
+            data-pdf-link
+          >
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 3v12m0 0 4-4m-4 4-4-4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" />
+            </svg>
+            Descargar CV
+          </a>
+
+          <button
+            id="menu-btn"
+            class="icon-btn lg:hidden"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Abrir menú"
+          >
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" class="menu-open-icon" />
+              <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" class="menu-close-icon" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Menú móvil -->
+    <div id="mobile-menu" hidden>
+      <nav class="flex flex-col" aria-label="Secciones del CV (móvil)">
+        <a class="border-b border-line/10 py-4 font-display text-2xl" href="#perfil">Perfil</a>
+        <a class="border-b border-line/10 py-4 font-display text-2xl" href="#experiencia">Experiencia</a>
+        <a class="border-b border-line/10 py-4 font-display text-2xl" href="#proyectos">Proyectos</a>
+        <a class="border-b border-line/10 py-4 font-display text-2xl" href="#capacidades">Capacidades</a>
+        <a class="border-b border-line/10 py-4 font-display text-2xl" href="#formacion">Formación</a>
+        <a class="border-b border-line/10 py-4 font-display text-2xl" href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn-primary mt-8 w-full" href="assets/cv-geronimo-banegas.pdf" download data-pdf-link>
+        Descargar CV en PDF
+      </a>
+      <p class="mt-6 font-mono text-[11px] uppercase tracking-[0.12em] text-faint">
+        Buenos Aires, AR · UTC−3
+      </p>
+    </div>
+
+    <main id="contenido">
+      <!-- ===================== Hero ===================== -->
+      <section class="hero-lines relative overflow-hidden pb-14 pt-[124px] md:pb-20 md:pt-[152px]">
+        <div class="shell relative">
+          <div class="grid gap-12 lg:grid-cols-12 lg:gap-10">
+            <div class="lg:col-span-8 xl:col-span-7">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-2" data-reveal>
+                <span class="kicker">CV · 2026</span>
+                <span class="h-3 w-px bg-line/25"></span>
+                <span class="kicker">Soporte IT · Ciberdefensa · Desarrollo</span>
+              </div>
+
+              <h1 class="mt-6 text-[clamp(2.6rem,7.4vw,4.9rem)] leading-[0.94] tracking-[-0.035em]" data-reveal style="--reveal-delay: 60ms">
+                Gerónimo<br />
+                <span class="text-ink">Banegas Knuttzen</span>
+              </h1>
+
+              <p class="mt-7 max-w-[46ch] text-[17px] leading-[1.65] text-muted md:text-[18px]" data-reveal style="--reveal-delay: 120ms">
+                Analista de soporte IT senior, estudiante de Ciberdefensa y desarrollador web.
+                Administro infraestructura, ordeno accesos y automatizo lo que se repite.
+              </p>
+
+              <div class="mt-9 flex flex-wrap items-center gap-3" data-reveal style="--reveal-delay: 180ms">
+                <a class="btn btn-primary" href="assets/cv-geronimo-banegas.pdf" download data-pdf-link>
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M12 3v12m0 0 4-4m-4 4-4-4" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" />
+                  </svg>
+                  Descargar CV
+                  <span class="ml-1 font-mono text-[10px] tracking-[0.08em] opacity-70">PDF</span>
+                </a>
+                <a class="btn btn-outline" href="mailto:geronimo.bknuttzen@gmail.com">
+                  Escribime
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+
+              <ul class="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] text-muted" data-reveal style="--reveal-delay: 240ms">
+                <li>
+                  <a class="link" href="mailto:geronimo.bknuttzen@gmail.com">geronimo.bknuttzen@gmail.com</a>
+                </li>
+                <li class="hidden h-3 w-px bg-line/25 sm:block"></li>
+                <li>
+                  <a
+                    class="link"
+                    href="https://www.linkedin.com/in/geronimo-banegas-knuttzen"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn</a
+                  >
+                </li>
+                <li class="hidden h-3 w-px bg-line/25 sm:block"></li>
+              </ul>
+            </div>
+
+            <!-- Ficha -->
+            <aside class="lg:col-span-4 xl:col-span-4 xl:col-start-9" data-reveal style="--reveal-delay: 160ms">
+              <div class="panel p-5 md:p-6">
+                <div class="flex items-center justify-between border-b border-line/10 pb-3">
+                  <span class="kicker">Ficha</span>
+                  <span class="font-mono text-[10px] tracking-[0.1em] text-faint">AR · UTC−3</span>
+                </div>
+
+                <dl class="mt-1">
+                  <div class="fact-row">
+                    <dt class="fact-key">Rol</dt>
+                    <dd class="fact-val">Soporte IT SSR</dd>
+                  </div>
+                  <div class="fact-row">
+                    <dt class="fact-key">Empresa</dt>
+                    <dd class="fact-val">Minders</dd>
+                  </div>
+                  <div class="fact-row">
+                    <dt class="fact-key">Foco</dt>
+                    <dd class="fact-val">Infraestructura, identidad y soporte</dd>
+                  </div>
+                  <div class="fact-row">
+                    <dt class="fact-key">Estudios</dt>
+                    <dd class="fact-val">Lic. en Ciberdefensa, UNDEF (en curso)</dd>
+                  </div>
+                  <div class="fact-row">
+                    <dt class="fact-key">Idiomas</dt>
+                    <dd class="fact-val">Español nativo · Inglés B2</dd>
+                  </div>
+                </dl>
+
+                <div class="mt-5 flex items-center gap-2 border-t border-line/10 pt-4">
+                  <span class="relative flex h-2 w-2">
+                    <span class="absolute inline-flex h-full w-full rounded-full bg-accent/40"></span>
+                    <span class="relative inline-flex h-2 w-2 rounded-full bg-accent"></span>
+                  </span>
+                  <span class="font-mono text-[10px] uppercase tracking-[0.1em] text-muted"
+                    >Abierto a nuevas oportunidades</span
+                  >
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Cifras -->
+          <dl class="mt-14 grid grid-cols-2 gap-y-8 border-t border-line/15 pt-8 md:mt-20 md:grid-cols-4" data-reveal>
+            <div class="pr-4 md:border-r md:border-line/15">
+              <dt class="kicker">Experiencia</dt>
+              <dd class="mt-2 font-display text-[clamp(1.9rem,3.4vw,2.6rem)] leading-none">6+ años</dd>
+              <p class="mt-2 text-[12px] leading-snug text-faint">en soporte, sistemas e infraestructura</p>
+            </div>
+            <div class="pl-4 md:border-r md:border-line/15 md:pl-8">
+              <dt class="kicker">Certificaciones</dt>
+              <dd class="mt-2 font-display text-[clamp(1.9rem,3.4vw,2.6rem)] leading-none">11</dd>
+              <p class="mt-2 text-[12px] leading-snug text-faint">seguridad, Linux, datos y cloud</p>
+            </div>
+            <div class="pr-4 md:border-r md:border-line/15 md:pl-8">
+              <dt class="kicker">Proyectos</dt>
+              <dd class="mt-2 font-display text-[clamp(1.9rem,3.4vw,2.6rem)] leading-none">7</dd>
+              <p class="mt-2 text-[12px] leading-snug text-faint">documentados en este CV</p>
+            </div>
+            <div class="pl-4 md:pl-8">
+              <dt class="kicker">Áreas</dt>
+              <dd class="mt-2 font-display text-[clamp(1.9rem,3.4vw,2.6rem)] leading-none">3</dd>
+              <p class="mt-2 text-[12px] leading-snug text-faint">soporte, seguridad y desarrollo</p>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ===================== 01 Perfil ===================== -->
+      <section id="perfil" class="border-t border-line/15 py-16 md:py-24">
+        <div class="shell">
+          <div class="grid gap-10 lg:grid-cols-12">
+            <div class="lg:col-span-3">
+              <div class="flex items-baseline gap-3">
+                <span class="font-mono text-[11px] tracking-[0.1em] text-accent">01</span>
+                <h2 class="text-[clamp(1.35rem,2.2vw,1.6rem)]">Perfil</h2>
+              </div>
+            </div>
+
+            <div class="lg:col-span-8 lg:col-start-5">
+              <p class="max-w-prose text-[17px] leading-[1.7] md:text-[18px]">
+                Trabajo en la intersección entre el soporte al usuario y la operación de sistemas:
+                resuelvo incidentes, administro infraestructura y dejo cada procedimiento documentado
+                para que el próximo caso cueste menos. En Minders sumo la mirada de seguridad —
+                controles de acceso, activos digitales y continuidad — y acompaño proyectos técnicos
+                como referente interno.
+              </p>
+              <p class="mt-5 max-w-prose text-[15px] leading-[1.7] text-muted">
+                Estudio la Licenciatura en Ciberdefensa en la UNDEF y vengo del desarrollo web, así que
+                también construyo las herramientas que faltan: desde una app de macOS para reportar
+                fallos hasta una API con autenticación y permisos por organización. Doy clases de NTICx
+                en secundaria, y eso me obliga a explicar lo técnico sin atajos.
+              </p>
+
+              <div class="mt-9">
+                <h3 class="kicker">Competencias</h3>
+                <ul class="mt-3 flex flex-wrap gap-2">
+                  <li class="tag">Soporte multinivel</li>
+                  <li class="tag">Administración Linux / Windows</li>
+                  <li class="tag">Redes y troubleshooting</li>
+                  <li class="tag">Gestión de identidades</li>
+                  <li class="tag">Ciberseguridad</li>
+                  <li class="tag">Automatización</li>
+                  <li class="tag">Documentación técnica</li>
+                  <li class="tag">Auditoría de sistemas</li>
+                  <li class="tag">Desarrollo web</li>
+                  <li class="tag">Docencia</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 02 Experiencia ===================== -->
+      <section id="experiencia" class="border-t border-line/15 py-16 md:py-24">
+        <div class="shell">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div class="flex items-baseline gap-3">
+              <span class="font-mono text-[11px] tracking-[0.1em] text-accent">02</span>
+              <h2 class="text-[clamp(1.35rem,2.2vw,1.6rem)]">Experiencia</h2>
+            </div>
+            <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-faint">
+              7 roles · 2020 — hoy
+            </p>
+          </div>
+
+          <div class="mt-8" id="experience-list">
+            <article class="exp-item is-open">
+              <h3>
+                <button class="exp-trigger" type="button" aria-expanded="true" aria-controls="exp-1">
+                  <span class="font-mono text-[11px] uppercase tracking-[0.08em] text-muted md:pt-1.5"
+                    >dic 2025 — hoy</span
+                  >
+                  <span>
+                    <span class="block text-[19px] font-medium leading-tight">Soporte IT SSR</span>
+                    <span class="mt-1 block text-[13px] text-muted">Minders · Buenos Aires · Híbrido</span>
+                  </span>
+                  <span class="exp-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="exp-panel" id="exp-1">
+                <div>
+                  <div class="exp-body">
+                    <ul class="space-y-2">
+                      <li class="bullet">
+                        Diseño e implemento controles de ciberseguridad para reforzar la postura de
+                        seguridad de la organización.
+                      </li>
+                      <li class="bullet">
+                        Administro la infraestructura IT y sostengo la continuidad de los servicios
+                        internos.
+                      </li>
+                      <li class="bullet">
+                        Gestiono activos digitales y los procesos de asignación y control de inventario.
+                      </li>
+                      <li class="bullet">
+                        Administro el sitio web corporativo y acompaño la migración a Strapi 5 como
+                        referente técnico y de seguridad.
+                      </li>
+                      <li class="bullet">
+                        Resuelvo incidentes de usuarios y de operación, con documentación de cada caso.
+                      </li>
+                    </ul>
+                    <ul class="mt-5 flex flex-wrap gap-2">
+                      <li class="tag">Linux</li>
+                      <li class="tag">Windows</li>
+                      <li class="tag">Microsoft Entra</li>
+                      <li class="tag">Nginx</li>
+                      <li class="tag">PostgreSQL</li>
+                      <li class="tag">Strapi</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="exp-item">
+              <h3>
+                <button class="exp-trigger" type="button" aria-expanded="false" aria-controls="exp-2">
+                  <span class="font-mono text-[11px] uppercase tracking-[0.08em] text-muted md:pt-1.5"
+                    >abr 2025 — may 2025</span
+                  >
+                  <span>
+                    <span class="block text-[19px] font-medium leading-tight">Agente de Soporte Senior</span>
+                    <span class="mt-1 block text-[13px] text-muted">EducaciónIT · Buenos Aires</span>
+                  </span>
+                  <span class="exp-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="exp-panel" id="exp-2">
+                <div>
+                  <div class="exp-body">
+                    <ul class="space-y-2">
+                      <li class="bullet">
+                        Supervisé la operación del Help Desk y coordiné las actividades de soporte del
+                        equipo.
+                      </li>
+                      <li class="bullet">
+                        Administré componentes de infraestructura y activos digitales, incluidos procesos
+                        de inventario.
+                      </li>
+                      <li class="bullet">
+                        Desarrollé automatizaciones para reducir tareas repetitivas del flujo de soporte.
+                      </li>
+                    </ul>
+                    <ul class="mt-5 flex flex-wrap gap-2">
+                      <li class="tag">Help Desk</li>
+                      <li class="tag">Automatización</li>
+                      <li class="tag">Inventario</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="exp-item">
+              <h3>
+                <button class="exp-trigger" type="button" aria-expanded="false" aria-controls="exp-3">
+                  <span class="font-mono text-[11px] uppercase tracking-[0.08em] text-muted md:pt-1.5"
+                    >sep 2022 — feb 2025</span
+                  >
+                  <span>
+                    <span class="block text-[19px] font-medium leading-tight">Agente de Soporte Junior</span>
+                    <span class="mt-1 block text-[13px] text-muted">EducaciónIT · Buenos Aires</span>
+                  </span>
+                  <span class="exp-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="exp-panel" id="exp-3">
+                <div>
+                  <div class="exp-body">
+                    <ul class="space-y-2">
+                      <li class="bullet">
+                        Brindé soporte técnico multinivel a usuarios finales, en forma presencial y
+                        remota.
+                      </li>
+                      <li class="bullet">
+                        Hice mantenimiento de infraestructura y diagnóstico de fallas de software,
+                        hardware y red.
+                      </li>
+                      <li class="bullet">
+                        Mantuve entornos de base de datos y la disponibilidad de los datos operativos.
+                      </li>
+                      <li class="bullet">
+                        Documenté procedimientos y acompañé a usuarios en la adopción de herramientas.
+                      </li>
+                    </ul>
+                    <ul class="mt-5 flex flex-wrap gap-2">
+                      <li class="tag">Soporte N1/N2</li>
+                      <li class="tag">Redes</li>
+                      <li class="tag">SQL Server</li>
+                      <li class="tag">Documentación</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="exp-item">
+              <h3>
+                <button class="exp-trigger" type="button" aria-expanded="false" aria-controls="exp-4">
+                  <span class="font-mono text-[11px] uppercase tracking-[0.08em] text-muted md:pt-1.5"
+                    >mar 2024 — hoy</span
+                  >
+                  <span>
+                    <span class="block text-[19px] font-medium leading-tight">Docente de NTICx</span>
+                    <span class="mt-1 block text-[13px] text-muted">Colegio Secundario SCM · Buenos Aires</span>
+                  </span>
+                  <span class="exp-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="exp-panel" id="exp-4">
+                <div>
+                  <div class="exp-body">
+                    <ul class="space-y-2">
+                      <li class="bullet">
+                        Dicto Nuevas Tecnologías de la Información y la Conectividad en nivel secundario.
+                      </li>
+                      <li class="bullet">
+                        Armo materiales y actividades prácticas sobre alfabetización digital,
+                        herramientas de productividad y conectividad.
+                      </li>
+                      <li class="bullet">
+                        Diseño consignas que combinan uso crítico de la información y producción digital.
+                      </li>
+                    </ul>
+                    <ul class="mt-5 flex flex-wrap gap-2">
+                      <li class="tag">Docencia</li>
+                      <li class="tag">Material didáctico</li>
+                      <li class="tag">Alfabetización digital</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="exp-item">
+              <h3>
+                <button class="exp-trigger" type="button" aria-expanded="false" aria-controls="exp-5">
+                  <span class="font-mono text-[11px] uppercase tracking-[0.08em] text-muted md:pt-1.5"
+                    >mar 2022 — ago 2022</span
+                  >
+                  <span>
+                    <span class="block text-[19px] font-medium leading-tight">Desarrollador Web</span>
+                    <span class="mt-1 block text-[13px] text-muted">Freelance · Remoto</span>
+                  </span>
+                  <span class="exp-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="exp-panel" id="exp-5">
+                <div>
+                  <div class="exp-body">
+                    <ul class="space-y-2">
+                      <li class="bullet">
+                        Desarrollé sitios, portafolios y soluciones de e-commerce para clientes.
+                      </li>
+                      <li class="bullet">
+                        Implementé con PHP, JavaScript, HTML y CSS, y entornos basados en Moodle.
+                      </li>
+                      <li class="bullet">Relevé requerimientos y entregué soluciones a medida.</li>
+                    </ul>
+                    <ul class="mt-5 flex flex-wrap gap-2">
+                      <li class="tag">PHP</li>
+                      <li class="tag">JavaScript</li>
+                      <li class="tag">CSS</li>
+                      <li class="tag">Moodle</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="exp-item">
+              <h3>
+                <button class="exp-trigger" type="button" aria-expanded="false" aria-controls="exp-6">
+                  <span class="font-mono text-[11px] uppercase tracking-[0.08em] text-muted md:pt-1.5"
+                    >dic 2020 — mar 2022</span
+                  >
+                  <span>
+                    <span class="block text-[19px] font-medium leading-tight">Administrador de Sistemas</span>
+                    <span class="mt-1 block text-[13px] text-muted">MaxMat S.R.L. · Buenos Aires</span>
+                  </span>
+                  <span class="exp-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="exp-panel" id="exp-6">
+                <div>
+                  <div class="exp-body">
+                    <ul class="space-y-2">
+                      <li class="bullet">
+                        Administré los sistemas informáticos del negocio y su operación diaria.
+                      </li>
+                      <li class="bullet">Desarrollé e implementé software de apoyo a la operación.</li>
+                      <li class="bullet">Di soporte de nivel 1 y 2 en hardware, software y sistemas.</li>
+                    </ul>
+                    <ul class="mt-5 flex flex-wrap gap-2">
+                      <li class="tag">Windows</li>
+                      <li class="tag">Soporte N1/N2</li>
+                      <li class="tag">Desarrollo interno</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="exp-item">
+              <h3>
+                <button class="exp-trigger" type="button" aria-expanded="false" aria-controls="exp-7">
+                  <span class="font-mono text-[11px] uppercase tracking-[0.08em] text-muted md:pt-1.5"
+                    >ago 2020 — nov 2020</span
+                  >
+                  <span>
+                    <span class="block text-[19px] font-medium leading-tight">Administrador de Sistemas</span>
+                    <span class="mt-1 block text-[13px] text-muted">BGR SRL · Buenos Aires</span>
+                  </span>
+                  <span class="exp-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="exp-panel" id="exp-7">
+                <div>
+                  <div class="exp-body">
+                    <ul class="space-y-2">
+                      <li class="bullet">
+                        Gestioné sistemas IT y el día a día tecnológico de la empresa.
+                      </li>
+                      <li class="bullet">Implementé software y brindé asistencia técnica al personal.</li>
+                    </ul>
+                    <ul class="mt-5 flex flex-wrap gap-2">
+                      <li class="tag">Sistemas</li>
+                      <li class="tag">Soporte</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 03 Proyectos ===================== -->
+      <section id="proyectos" class="border-t border-line/15 py-16 md:py-24">
+        <div class="shell">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div class="flex items-baseline gap-3">
+              <span class="font-mono text-[11px] tracking-[0.1em] text-accent">03</span>
+              <h2 class="text-[clamp(1.35rem,2.2vw,1.6rem)]">Proyectos destacados</h2>
+            </div>
+            <p class="max-w-[38ch] text-[13px] leading-snug text-muted">
+              Herramientas internas, prototipos y diseños técnicos. Cada ficha indica su estado real.
+            </p>
+          </div>
+
+          <div class="mt-8 flex flex-wrap items-center gap-2" role="group" aria-label="Filtrar proyectos por tecnología">
+            <button class="chip" type="button" data-filter="todos" aria-pressed="true">
+              Todos <span class="chip-count">7</span>
+            </button>
+            <button class="chip" type="button" data-filter="automatizacion" aria-pressed="false">
+              Automatización <span class="chip-count">2</span>
+            </button>
+            <button class="chip" type="button" data-filter="backend" aria-pressed="false">
+              Backend <span class="chip-count">3</span>
+            </button>
+            <button class="chip" type="button" data-filter="datos" aria-pressed="false">
+              Datos <span class="chip-count">2</span>
+            </button>
+            <button class="chip" type="button" data-filter="linux" aria-pressed="false">
+              Linux <span class="chip-count">1</span>
+            </button>
+            <button class="chip" type="button" data-filter="macos" aria-pressed="false">
+              macOS <span class="chip-count">1</span>
+            </button>
+            <button class="chip" type="button" data-filter="seguridad" aria-pressed="false">
+              Seguridad <span class="chip-count">4</span>
+            </button>
+            <button class="chip" type="button" data-filter="gobernanza" aria-pressed="false">
+              Gobernanza <span class="chip-count">2</span>
+            </button>
+          </div>
+
+          <p class="sr-only" role="status" aria-live="polite" id="filter-status">Mostrando 7 proyectos.</p>
+
+          <div class="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3" id="project-grid">
+            <article class="project" data-tech="automatizacion datos">
+              <div class="flex items-start justify-between gap-4">
+                <span class="font-mono text-[11px] tracking-[0.1em] text-faint">P—01</span>
+                <span class="status" data-state="live">MVP en curso</span>
+              </div>
+              <h3 class="mt-5 text-[20px] leading-tight">Riesgos y BIA</h3>
+              <p class="mt-2 flex-1 text-[14px] leading-relaxed text-muted">
+                Evaluación de riesgo por proceso en cinco pilares —procesos, infraestructura,
+                tecnología, personas y factores externos— que cuantifica impacto y alimenta un
+                análisis de impacto al negocio. Acceso sólo por invitación.
+              </p>
+              <ul class="mt-5 flex flex-wrap gap-1.5 border-t border-line/10 pt-4">
+                <li class="tag">Apps Script</li>
+                <li class="tag">Sheets</li>
+                <li class="tag">JavaScript</li>
+              </ul>
+            </article>
+
+            <article class="project" data-tech="macos seguridad">
+              <div class="flex items-start justify-between gap-4">
+                <span class="font-mono text-[11px] tracking-[0.1em] text-faint">P—02</span>
+                <span class="status">Prototipo</span>
+              </div>
+              <h3 class="mt-5 text-[20px] leading-tight">Minders Support</h3>
+              <p class="mt-2 flex-1 text-[14px] leading-relaxed text-muted">
+                App de escritorio para macOS que reúne diagnósticos del equipo en un reporte de
+                incidente. La persona lo revisa y decide cómo enviarlo a soporte: nada sale
+                automáticamente.
+              </p>
+              <ul class="mt-5 flex flex-wrap gap-1.5 border-t border-line/10 pt-4">
+                <li class="tag">Swift</li>
+                <li class="tag">SwiftUI</li>
+                <li class="tag">macOS</li>
+              </ul>
+            </article>
+
+            <article class="project" data-tech="backend datos seguridad">
+              <div class="flex items-start justify-between gap-4">
+                <span class="font-mono text-[11px] tracking-[0.1em] text-faint">P—03</span>
+                <span class="status" data-state="live">API probada</span>
+              </div>
+              <h3 class="mt-5 text-[20px] leading-tight">IP Sys — Backend</h3>
+              <p class="mt-2 flex-1 text-[14px] leading-relaxed text-muted">
+                API en Go sobre PostgreSQL con Supabase Auth, autorización por membresía y
+                organización activa. Rutas de identidad, listado y alta de expedientes con datos
+                ficticios en pruebas.
+              </p>
+              <ul class="mt-5 flex flex-wrap gap-1.5 border-t border-line/10 pt-4">
+                <li class="tag">Go</li>
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">Supabase</li>
+                <li class="tag">Auth</li>
+              </ul>
+            </article>
+
+            <article class="project" data-tech="seguridad gobernanza">
+              <div class="flex items-start justify-between gap-4">
+                <span class="font-mono text-[11px] tracking-[0.1em] text-faint">P—04</span>
+                <span class="status">Diseño</span>
+              </div>
+              <h3 class="mt-5 text-[20px] leading-tight">PhishLab</h3>
+              <p class="mt-2 flex-1 text-[14px] leading-relaxed text-muted">
+                Módulo de simulación de phishing interno con escenarios por audiencia, página
+                educativa e informes agregados. Mide reporte y aprendizaje, no clics individuales
+                como puntaje punitivo.
+              </p>
+              <ul class="mt-5 flex flex-wrap gap-1.5 border-t border-line/10 pt-4">
+                <li class="tag">Concientización</li>
+                <li class="tag">Threat simulation</li>
+                <li class="tag">Gobernanza</li>
+              </ul>
+            </article>
+
+            <article class="project" data-tech="linux backend">
+              <div class="flex items-start justify-between gap-4">
+                <span class="font-mono text-[11px] tracking-[0.1em] text-faint">P—05</span>
+                <span class="status" data-state="live">Staging listo</span>
+              </div>
+              <h3 class="mt-5 text-[20px] leading-tight">Migración a Strapi 5</h3>
+              <p class="mt-2 flex-1 text-[14px] leading-relaxed text-muted">
+                Servidor Ubuntu 24.04 con Strapi 5 bajo PM2, PostgreSQL y Nginx con HTTPS. SSH sólo
+                por clave en puerto no estándar, sin root ni contraseña, y firewall activo.
+              </p>
+              <ul class="mt-5 flex flex-wrap gap-1.5 border-t border-line/10 pt-4">
+                <li class="tag">Ubuntu</li>
+                <li class="tag">Nginx</li>
+                <li class="tag">PM2</li>
+                <li class="tag">Let's Encrypt</li>
+              </ul>
+            </article>
+
+            <article class="project" data-tech="seguridad gobernanza">
+              <div class="flex items-start justify-between gap-4">
+                <span class="font-mono text-[11px] tracking-[0.1em] text-faint">P—06</span>
+                <span class="status">Borrador</span>
+              </div>
+              <h3 class="mt-5 text-[20px] leading-tight">Accesos por rol</h3>
+              <p class="mt-2 flex-1 text-[14px] leading-relaxed text-muted">
+                Marco que separa qué dispositivo corresponde a un puesto de qué sistemas y permisos
+                necesita: movilidad, datos, riesgo, aprobación, SSO y MFA, duración y acceso
+                temporal.
+              </p>
+              <ul class="mt-5 flex flex-wrap gap-1.5 border-t border-line/10 pt-4">
+                <li class="tag">Gobernanza IT</li>
+                <li class="tag">MDM</li>
+                <li class="tag">Cumplimiento</li>
+              </ul>
+            </article>
+
+            <article class="project" data-tech="automatizacion backend">
+              <div class="flex items-start justify-between gap-4">
+                <span class="font-mono text-[11px] tracking-[0.1em] text-faint">P—07</span>
+                <span class="status">Diseño</span>
+              </div>
+              <h3 class="mt-5 text-[20px] leading-tight">Buzón Gmail con n8n</h3>
+              <p class="mt-2 flex-1 text-[14px] leading-relaxed text-muted">
+                Arquitectura para leer un buzón, extraer adjuntos y etiquetar mensajes sin usar la
+                contraseña ni delegación de dominio: Apps Script como puente a un webhook
+                autenticado, con idempotencia por ID.
+              </p>
+              <ul class="mt-5 flex flex-wrap gap-1.5 border-t border-line/10 pt-4">
+                <li class="tag">n8n</li>
+                <li class="tag">Apps Script</li>
+                <li class="tag">Webhooks</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 04 Capacidades ===================== -->
+      <section id="capacidades" class="border-t border-line/15 py-16 md:py-24">
+        <div class="shell">
+          <div class="flex items-baseline gap-3">
+            <span class="font-mono text-[11px] tracking-[0.1em] text-accent">04</span>
+            <h2 class="text-[clamp(1.35rem,2.2vw,1.6rem)]">Capacidades técnicas</h2>
+          </div>
+
+          <div class="mt-10 grid gap-x-10 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
+            <div class="border-t border-line/25 pt-5">
+              <h3 class="kicker">Lenguajes y scripting</h3>
+              <ul class="mt-4 flex flex-wrap gap-1.5">
+                <li class="tag">JavaScript</li>
+                <li class="tag">TypeScript</li>
+                <li class="tag">Node.js</li>
+                <li class="tag">PHP</li>
+                <li class="tag">Python</li>
+                <li class="tag">Go</li>
+                <li class="tag">SQL</li>
+                <li class="tag">Bash</li>
+                <li class="tag">PowerShell</li>
+                <li class="tag">Visual Basic</li>
+              </ul>
+            </div>
+
+            <div class="border-t border-line/25 pt-5">
+              <h3 class="kicker">Sistemas operativos</h3>
+              <ul class="mt-4 flex flex-wrap gap-1.5">
+                <li class="tag">Ubuntu</li>
+                <li class="tag">Debian</li>
+                <li class="tag">Linux Mint</li>
+                <li class="tag">Windows Server</li>
+                <li class="tag">Windows 10 / 11</li>
+                <li class="tag">macOS</li>
+              </ul>
+            </div>
+
+            <div class="border-t border-line/25 pt-5">
+              <h3 class="kicker">Infraestructura y cloud</h3>
+              <ul class="mt-4 flex flex-wrap gap-1.5">
+                <li class="tag">Microsoft Entra</li>
+                <li class="tag">AWS</li>
+                <li class="tag">GCP</li>
+                <li class="tag">Nginx</li>
+                <li class="tag">PM2</li>
+                <li class="tag">OPNsense</li>
+                <li class="tag">Cisco</li>
+                <li class="tag">VirtualBox</li>
+              </ul>
+            </div>
+
+            <div class="border-t border-line/25 pt-5">
+              <h3 class="kicker">Datos</h3>
+              <ul class="mt-4 flex flex-wrap gap-1.5">
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">SQL Server</li>
+                <li class="tag">MySQL</li>
+                <li class="tag">Supabase</li>
+                <li class="tag">Modelado y consultas</li>
+              </ul>
+            </div>
+
+            <div class="border-t border-line/25 pt-5">
+              <h3 class="kicker">Seguridad y gobernanza</h3>
+              <ul class="mt-4 flex flex-wrap gap-1.5">
+                <li class="tag">Zero Trust</li>
+                <li class="tag">Gestión de identidades</li>
+                <li class="tag">Hardening</li>
+                <li class="tag">Auditoría de sistemas</li>
+                <li class="tag">Continuidad operativa</li>
+                <li class="tag">Políticas de acceso</li>
+              </ul>
+            </div>
+
+            <div class="border-t border-line/25 pt-5">
+              <h3 class="kicker">Herramientas</h3>
+              <ul class="mt-4 flex flex-wrap gap-1.5">
+                <li class="tag">Git</li>
+                <li class="tag">Microsoft 365</li>
+                <li class="tag">Google Workspace</li>
+                <li class="tag">Confluence</li>
+                <li class="tag">YouTrack</li>
+                <li class="tag">Trello</li>
+                <li class="tag">Postman</li>
+                <li class="tag">VS Code</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 05 Formación ===================== -->
+      <section id="formacion" class="border-t border-line/15 py-16 md:py-24">
+        <div class="shell">
+          <div class="flex items-baseline gap-3">
+            <span class="font-mono text-[11px] tracking-[0.1em] text-accent">05</span>
+            <h2 class="text-[clamp(1.35rem,2.2vw,1.6rem)]">Formación y certificaciones</h2>
+          </div>
+
+          <div class="mt-10 grid gap-12 lg:grid-cols-12 lg:gap-10">
+            <!-- Estudios -->
+            <div class="lg:col-span-5">
+              <h3 class="kicker">Estudios</h3>
+              <ol class="mt-5">
+                <li class="border-t border-line/15 py-5 first:border-t-0 first:pt-0">
+                  <p class="font-mono text-[10px] uppercase tracking-[0.1em] text-faint">
+                    2026 — en curso
+                  </p>
+                  <h4 class="mt-2 text-[17px] font-medium leading-snug">Licenciatura en Ciberdefensa</h4>
+                  <p class="mt-1 text-[13px] text-muted">UNDEF — Universidad de la Defensa Nacional</p>
+                </li>
+                <li class="border-t border-line/15 py-5">
+                  <p class="font-mono text-[10px] uppercase tracking-[0.1em] text-faint">2024</p>
+                  <h4 class="mt-2 text-[17px] font-medium leading-snug">
+                    Diplomatura en Auditoría de Sistemas
+                  </h4>
+                  <p class="mt-1 text-[13px] text-muted">ESEP</p>
+                </li>
+                <li class="border-t border-line/15 py-5">
+                  <p class="font-mono text-[10px] uppercase tracking-[0.1em] text-faint">2021</p>
+                  <h4 class="mt-2 text-[17px] font-medium leading-snug">
+                    Diplomatura en Desarrollo Full Stack
+                  </h4>
+                  <p class="mt-1 text-[13px] text-muted">Universidad del Salvador (USAL)</p>
+                </li>
+                <li class="border-t border-line/15 py-5">
+                  <p class="font-mono text-[10px] uppercase tracking-[0.1em] text-faint">2001 — 2006</p>
+                  <h4 class="mt-2 text-[17px] font-medium leading-snug">
+                    Técnico en Electromecánica
+                  </h4>
+                  <p class="mt-1 text-[13px] text-muted">EET N.º 461 · Secundario técnico</p>
+                </li>
+              </ol>
+            </div>
+
+            <!-- Certificaciones -->
+            <div class="lg:col-span-6 lg:col-start-7">
+              <div class="flex items-baseline justify-between gap-4">
+                <h3 class="kicker">Certificaciones</h3>
+                <span class="font-mono text-[10px] tracking-[0.1em] text-faint">11 emitidas</span>
+              </div>
+
+              <ul class="mt-5">
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-t border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">SC-100: Microsoft Cybersecurity Architect</p>
+                    <p class="mt-0.5 text-[12px] text-muted">Microsoft Learn</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">nov 2025</span>
+                </li>
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-t border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">LFS183: Zero Trust</p>
+                    <p class="mt-0.5 text-[12px] text-muted">Linux Foundation</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">sep 2025</span>
+                </li>
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-t border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">Linux SysAdmin</p>
+                    <p class="mt-0.5 text-[12px] text-muted">EducaciónIT</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">sep 2025</span>
+                </li>
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-t border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">LFC108: Cybersecurity Essentials</p>
+                    <p class="mt-0.5 text-[12px] text-muted">Linux Foundation</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">may 2025</span>
+                </li>
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-t border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">Introducción a DevOps</p>
+                    <p class="mt-0.5 text-[12px] text-muted">EducaciónIT</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">jul 2024</span>
+                </li>
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-t border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">Introducción a Linux</p>
+                    <p class="mt-0.5 text-[12px] text-muted">EducaciónIT</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">mar 2024</span>
+                </li>
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-t border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">Análisis y Diseño con SQL Server</p>
+                    <p class="mt-0.5 text-[12px] text-muted">EducaciónIT</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">nov 2023</span>
+                </li>
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-t border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">Fundamentos de SQL Server</p>
+                    <p class="mt-0.5 text-[12px] text-muted">EducaciónIT</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">2023</span>
+                </li>
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-t border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">AWS Academy Cloud Foundations</p>
+                    <p class="mt-0.5 text-[12px] text-muted">Amazon Academy</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">2022</span>
+                </li>
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-t border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">Lógica de Programación 1 y 2</p>
+                    <p class="mt-0.5 text-[12px] text-muted">Alura Latam</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">2022</span>
+                </li>
+                <li class="grid grid-cols-[1fr_auto] items-baseline gap-4 border-y border-line/15 py-3.5">
+                  <div>
+                    <p class="text-[14px] leading-snug">Introducción a la Ciberseguridad</p>
+                    <p class="mt-0.5 text-[12px] text-muted">Pulsión Digital</p>
+                  </div>
+                  <span class="font-mono text-[10px] tracking-[0.08em] text-faint">2022</span>
+                </li>
+              </ul>
+              <p class="mt-4 text-[12px] leading-snug text-faint">
+                Los programas de EducaciónIT y Linux Foundation se listan con su fecha de emisión.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 06 Contacto ===================== -->
+      <section id="contacto" class="border-t border-line/15 py-16 md:py-24">
+        <div class="shell">
+          <div class="flex items-baseline gap-3">
+            <span class="font-mono text-[11px] tracking-[0.1em] text-accent">06</span>
+            <h2 class="text-[clamp(1.35rem,2.2vw,1.6rem)]">Contacto</h2>
+          </div>
+
+          <div class="mt-8 grid gap-10 lg:grid-cols-12 lg:items-end">
+            <div class="lg:col-span-7">
+              <p class="font-display text-[clamp(2rem,4.6vw,3.2rem)] leading-[1.02] tracking-[-0.03em]">
+                Busco un rol donde el soporte,<br class="hidden sm:block" />
+                la seguridad y el desarrollo<br class="hidden sm:block" />
+                se toquen.
+              </p>
+              <a
+                class="mt-8 inline-flex items-baseline gap-3 text-[clamp(1.05rem,2vw,1.35rem)] text-ink decoration-line/30 decoration-1 underline-offset-[6px] hover:underline hover:decoration-accent"
+                href="mailto:geronimo.bknuttzen@gmail.com"
+              >
+                geronimo.bknuttzen@gmail.com
+              </a>
+            </div>
+
+            <div class="lg:col-span-4 lg:col-start-9">
+              <dl class="border-t border-line/15">
+                <div class="fact-row">
+                  <dt class="fact-key">Teléfono</dt>
+                </div>
+                <div class="fact-row">
+                  <dt class="fact-key">LinkedIn</dt>
+                  <dd class="fact-val">
+                    <a
+                      class="link"
+                      href="https://www.linkedin.com/in/geronimo-banegas-knuttzen"
+                      target="_blank"
+                      rel="noopener"
+                      >geronimo-banegas-knuttzen</a
+                    >
+                  </dd>
+                </div>
+                <div class="fact-row">
+                  <dt class="fact-key">Base</dt>
+                  <dd class="fact-val">Buenos Aires, Argentina · UTC−3</dd>
+                </div>
+                <div class="fact-row">
+                  <dt class="fact-key">Modalidad</dt>
+                  <dd class="fact-val">Remoto o híbrido</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-line/15 py-8">
+      <div class="shell flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <p class="font-mono text-[10px] uppercase tracking-[0.1em] text-faint">
+          © <span id="year">2026</span> Gerónimo Banegas Knuttzen
+        </p>
+        <p class="font-mono text-[10px] uppercase tracking-[0.1em] text-faint">
+          HTML · Tailwind CSS · JavaScript · <a class="hover:text-ink" href="assets/cv-geronimo-banegas.pdf" download data-pdf-link>PDF</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="assets/main.js" defer></script>
+  <script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  const PICK_CAPABILITIES = ["pick"];
+  const PICK_CHAIN_LENGTH = 4;
+  const PICK_MAX_TEXT_CHARS = 120;
+  const PICK_MAX_HTML_CHARS = 300;
+
+  function truncate(value, maxChars) {
+    return value.length > maxChars ? value.slice(0, maxChars - 1) + "…" : value;
+  }
+
+  function isPickableElement(element) {
+    return (
+      element instanceof Element &&
+      element !== document.documentElement &&
+      element !== document.body
+    );
+  }
+
+  function resolvePickTarget(x, y) {
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+    const element = document.elementFromPoint(x, y);
+    return isPickableElement(element) ? element.closest("svg") || element : null;
+  }
+
+  function pickLabel(element) {
+    if (element.id) return element.localName + "#" + element.id;
+    return [element.localName].concat(Array.from(element.classList).slice(0, 2)).join(".");
+  }
+
+  // Only attributes that help find the element in source. data-* values and URL
+  // query strings or fragments can carry tokens.
+  const PICK_ATTRIBUTES = new Set([
+    "id",
+    "class",
+    "name",
+    "type",
+    "role",
+    "alt",
+    "aria-label",
+    "href",
+    "src",
+  ]);
+
+  function pickAttributeValue(attribute) {
+    return attribute.name === "href" || attribute.name === "src"
+      ? attribute.value.split(/[?#]/)[0]
+      : attribute.value;
+  }
+
+  function describePickElement(element) {
+    const chain = [];
+    for (
+      let current = element;
+      isPickableElement(current) && chain.length < PICK_CHAIN_LENGTH;
+      current = current.parentElement
+    ) {
+      chain.unshift(current);
+    }
+    const attributes = Array.from(element.attributes)
+      .filter((attribute) => PICK_ATTRIBUTES.has(attribute.name))
+      .map((attribute) => ` ${attribute.name}="${pickAttributeValue(attribute).replace(/"/g, "&quot;")}"`)
+      .join("");
+    const text = (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim();
+    return {
+      chain: chain.map(pickLabel),
+      html: truncate(`<${element.localName}${attributes}>`, PICK_MAX_HTML_CHARS),
+      text: text ? truncate(text, PICK_MAX_TEXT_CHARS) : undefined,
+    };
+  }
+
+  // Hover asks once per frame, and innerText on a large section forces layout,
+  // so only the rect is re-read while the pointer stays on the same element.
+  // Clicks ask for fresh details since the page may have changed the element.
+  let lastPick = null;
+
+  function describePickTarget(element, fresh) {
+    if (fresh || lastPick?.element !== element) {
+      lastPick = { element, details: describePickElement(element) };
+    }
+    const rect = element.getBoundingClientRect();
+    return {
+      rect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      ...lastPick.details,
+    };
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+      capabilities: PICK_CAPABILITIES,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_PICK") {
+      const element = resolvePickTarget(event.data.x, event.data.y);
+      postToTrustedTop({
+        type: "INLINE_EDIT_PICK_RESULT",
+        seq: event.data.seq,
+        target: element ? describePickTarget(element, event.data.fresh === true) : null,
+      });
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
